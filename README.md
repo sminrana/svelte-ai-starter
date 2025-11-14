@@ -57,7 +57,6 @@ Tailwind classes in components. Customize via `tailwind.config.cjs`.
 - `npm run dev` - start dev server
 - `npm run build` - production build
 - `npm run preview` - preview build
-- `npm run check` - type & Svelte check
 
 ## License
 MIT
